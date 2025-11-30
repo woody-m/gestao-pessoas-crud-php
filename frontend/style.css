@@ -1,0 +1,174 @@
+
+/* ======= VARIÁVEIS ======= */
+:root {
+--cor-azul: #2D6CDF;
+--cor-azul-claro: #A7BDE8;
+--cor-vermelho: #D64545;
+--cinza-claro: #E5E5E5;
+--cinza-medio: #CFCFCF;
+--cinza-escuro: #777;
+--fundo: #F7F7F7;
+--card: #FFFFFF;
+--borda: #D4D4D4;
+
+--radius: 8px;
+--btn-height: 42px;
+}
+
+/* ======= BASE ======= */
+body {
+margin: 0;
+background: var(--fundo);
+font-family: Arial, sans-serif;
+color: #222;
+}
+
+/* ======= HEADER ======= */
+.topo {
+width: 100%;
+background: var(--cinza-claro);
+border-bottom: 1px solid var(--borda);
+}
+
+.barra-azul {
+height: 6px;
+width: 100%;
+background: var(--cor-azul);
+}
+
+.topo h1 {
+margin: 16px 0;
+padding-left: 24px;
+font-size: 26px;
+color: #000;
+}
+
+/* ======= LAYOUT ======= */
+.container {
+max-width: 1200px;
+margin: 30px auto;
+display: flex;
+gap: 24px;
+padding: 0 20px;
+}
+
+/* ======= CARDS ======= */
+.card {
+background: var(--card);
+border: 1px solid var(--borda);
+border-radius: var(--radius);
+padding: 20px;
+width: 50%;
+}
+
+.card h2 {
+margin-top: 0;
+font-size: 18px;
+}
+
+/* ======= FORM ======= */
+label {
+display: block;
+margin-top: 12px;
+font-weight: 600;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid var(--borda);
+border-radius: var(--radius);
+margin-top: 6px;
+}
+
+/* ======= BOTÕES ======= */
+.btn {
+border: none;
+height: var(--btn-height);
+border-radius: var(--radius);
+font-weight: bold;
+cursor: pointer;
+}
+
+.btn-full {
+width: 100%;
+}
+
+.btn-half {
+width: calc(50% - 10px);
+}
+
+/* CORES CORPORATIVAS */
+.btn-azul {
+background: var(--cor-azul);
+color: white;
+}
+
+.btn-azul:hover {
+background: #1f50b3;
+}
+
+.btn-vermelho {
+background: var(--cor-vermelho);
+color: white;
+}
+
+.btn-vermelho:hover {
+background: #b53737;
+}
+
+/* ======= TABELA ======= */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 16px;
+}
+
+thead th {
+text-align: left;
+padding: 12px;
+background: var(--cinza-claro);
+border-bottom: 1px solid var(--borda);
+}
+
+tbody td {
+padding: 12px;
+border-bottom: 1px solid var(--borda);
+}
+
+td .acoes {
+display: flex;
+gap: 10px;
+}
+
+td button {
+width: 90px;
+}
+
+/* ====== MODAL ====== */
+.modal-overlay {
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.4);
+display: none;
+justify-content: center;
+align-items: center;
+}
+
+.modal {
+background: white;
+padding: 24px;
+border-radius: var(--radius);
+width: 400px;
+}
+
+.modal h3 {
+text-align: center;
+margin-top: 0;
+}
+
+.modal-buttons {
+display: flex;
+gap: 10px;
+margin-top: 16px;
+}

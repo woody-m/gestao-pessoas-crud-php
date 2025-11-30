@@ -1,0 +1,46 @@
+# Sistema / OS
+.DS_Store
+Thumbs.db
+
+# IDEs / editores
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs e cache
+*.log
+tmp/
+cache/
+
+# Dependências (PHP composer)
+vendor/
+composer.lock
+
+# Node
+node_modules/
+
+# Arquivos de ambiente / credenciais
+.env
+.env.local
+.env.*.local
+config/config.php
+config/*.local.php
+
+# Banco de dados / dumps (evite subir dados reais)
+*.sql
+*.sqlite
+/db.sqlite
+/db/*.sql
+
+# Build / dist
+dist/
+build/
+
+# MAMP/ local
+/Applications/MAMP/logs/
+/Applications/MAMP/tmp/
+
+# Outros
+*.bak
+*.swp
