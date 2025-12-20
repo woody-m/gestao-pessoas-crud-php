@@ -99,24 +99,29 @@ Também compatível com XAMPP/WAMP em outros sistemas, com ajustes de caminho e 
 
 ## 📂 Configuração do Projeto
 Clone ou baixe este repositório:
-```git clone https://github.com/woody-m/gestao-pessoas-crud-php.git
+```
+git clone https://github.com/woody-m/gestao-pessoas-crud-php.git
 ```
 Copie a pasta do projeto para o diretório do MAMP:
-```/Applications/MAMP/htdocs/
+```
+/Applications/MAMP/htdocs/
 ```
 Certifique-se de que o nome da pasta seja:
-```crud-pessoas-php
+```
+crud-pessoas-php
 ```
 ---
 
 ## 🗄 Configuração do Banco de Dados
 Inicie os servidores Apache e MySQL pelo MAMP.
 Crie o banco de dados:
-```CREATE DATABASE teste_fullstack;
+```
+CREATE DATABASE teste_fullstack;
 ```
 Selecione o banco teste_fullstack e execute o script da tabela pessoas (acima).
 Verifique o arquivo de conexão:
-```config/database.php
+```
+config/database.php
 ```
 Ajuste usuário, senha ou porta se necessário
 (padrão MAMP: usuário root, senha root).
@@ -187,7 +192,9 @@ Paginação e filtros avançados
 Dashboard gerencial
 Logs de operações
 Testes automatizados
-Integração com outros sistemas via API
+Integração com outros sistemas via API.
+
+---
 👩🏻‍💻 Desenvolvido por
 Bruna Woodymila Siqueira Lopes
 
