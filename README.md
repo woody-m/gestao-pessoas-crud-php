@@ -42,6 +42,7 @@ O objetivo é demonstrar domínio em **frontend, backend, banco de dados**, inte
 
 ## 📁 Estrutura de Pastas
 
+```
 crud-pessoas-php/
 ├── api/
 │ └── pessoas.php -> API RESTful (CRUD completo)
@@ -52,7 +53,7 @@ crud-pessoas-php/
 │ ├── style.css -> Estilização completa
 │ └── script.js -> Lógica do frontend (Fetch API)
 └── README.m
-
+```
 
 ---
 
